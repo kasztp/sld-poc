@@ -19,7 +19,7 @@ sld-writer = "sld_processor.cli:cli_writer"
 
 [dependency-groups]
 dev = [
-    "pytest>=9.0.1",
+    "pytest>=9.0.3",
     "ruff>=0.14.6",
 ]
 
